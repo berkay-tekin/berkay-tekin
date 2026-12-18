@@ -19,7 +19,7 @@ Programlamaya C ile başladım. Veri yapıları ve algoritmaları C ile, nesne y
 
 ### Nasıl çalışıyorum
 
-Projelerimde yapay zekâ destekli geliştirme araçlarını (Claude Code, GitHub Copilot) kullanıyorum. Bu sayede staj ve bitirme projemde yeni teknolojilerle çalışan ürünler çıkarabildim; bu teknolojilerin temellerini öğrenmeye devam ediyorum.
+Projelerimde yapay zekâ destekli geliştirme araçlarını kullanıyorum. Bu sayede staj ve bitirme projemde yeni teknolojilerle çalışan ürünler çıkarabildim; bu teknolojilerin temellerini öğrenmeye devam ediyorum.
 
 ### İletişim
 
