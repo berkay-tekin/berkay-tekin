@@ -1,6 +1,6 @@
 ## Merhaba, ben Berkay 👋
 
-Gazi Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve Kocaeli'de yaşıyorum. Endüstriyel otomasyon (mekatronik) lisesinden mezunum; donanımla birlikte çalışan yazılımlar ilgimi çekiyor.
+Gazi Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim ve Kocaeli'de yaşıyorum. Lisede Endüstriyel otomasyon (mekatronik) alanından mezunum; donanımla birlikte çalışan yazılımlar ilgimi çekiyor.
 
 🔎 **2027 bahar dönemi işyeri eğitimi için Kocaeli'de fırsat arıyorum.**
 
